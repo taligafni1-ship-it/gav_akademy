@@ -74,7 +74,7 @@ class ApiService {
       headers: {'Content-Type': 'application/json'},
       body: jsonEncode({
         'StudentId': studentId,
-        'CourseId': int.parse(courseId),
+        'CourseId': courseId, //  תוקן: נשלח כ-String ישירות ללא int.parse
         'IsAvailable': false,
         'IsInPerson': false,
         'WantsHelp': true,
@@ -135,7 +135,7 @@ class ApiService {
       url,
       headers: {'Content-Type': 'application/json'},
       body: jsonEncode({
-        'CourseId': int.parse(id),
+        'CourseId': id, //  תוקן: נשלח כ-String ישירות ללא int.parse
         'Name': name,
         'Description': description,
       }),

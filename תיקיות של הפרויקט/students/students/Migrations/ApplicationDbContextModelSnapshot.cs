@@ -75,6 +75,12 @@ namespace students.Migrations
                     b.Property<string>("StudentId")
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("Address")
+                        .HasColumnType("TEXT");
+
+                    b.Property<double?>("Grade")
+                        .HasColumnType("REAL");
+
                     b.Property<string>("StudentPassword")
                         .IsRequired()
                         .HasColumnType("TEXT");
@@ -107,6 +113,9 @@ namespace students.Migrations
                     b.Property<string>("CourseId")
                         .HasColumnType("TEXT");
 
+                    b.Property<string>("Address")
+                        .HasColumnType("TEXT");
+
                     b.Property<bool>("IsAvailable")
                         .HasColumnType("INTEGER");
 
@@ -118,6 +127,15 @@ namespace students.Migrations
 
                     b.Property<double?>("Longitude")
                         .HasColumnType("REAL");
+
+                    b.Property<double?>("MaxDistanceKm")
+                        .HasColumnType("REAL");
+
+                    b.Property<bool>("WantsHelp")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<bool>("WantsToTeach")
+                        .HasColumnType("INTEGER");
 
                     b.HasKey("StudentId", "CourseId");
 
